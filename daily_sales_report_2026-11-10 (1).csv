@@ -1,0 +1,20 @@
+--- DAILY EXECUTIVE SUMMARY ---
+Report Date,2026-11-10
+Total Orders,6
+Total Revenue,"Rs. 1,002.00"
+Average Order Value,Rs. 167.00
+
+--- PERFORMANCE BY PRODUCT CATEGORY ---
+Category,Units Sold,Total Revenue
+Electronics,9,Rs. 410.00
+Furniture,6,Rs. 442.00
+Lifestyle,10,Rs. 150.00
+
+--- ITEMIZED ITEM TRANSACTION LOG ---
+Transaction ID,Product Name,Category,Quantity Sold,Unit Price,Total Revenue
+1001,Wireless Mouse,Electronics,5,Rs. 25.00,Rs. 125.00
+1002,Office Chair,Furniture,2,Rs. 150.00,Rs. 300.00
+1003,Mechanical Keyboard,Electronics,3,Rs. 80.00,Rs. 240.00
+1004,Desk Lamp,Furniture,4,Rs. 35.50,Rs. 142.00
+1005,Water Bottle,Lifestyle,10,Rs. 15.00,Rs. 150.00
+1006,Bluetooth Speaker,Electronics,1,Rs. 45.00,Rs. 45.00
